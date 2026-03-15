@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>🔗 Essay Trainer – 22 bài PTE</title>
+<title>Essay Trainer – 12 bài mới</title>
 <style>
 :root {
   --bg:#fff;--bg2:#f5f5f4;--bg3:#fafaf9;
@@ -15,21 +15,16 @@
   --red:#dc2626;--red-bg:#fef2f2;--red-b:#fecaca;
   --purple:#7c3aed;--purple-bg:#f5f3ff;--purple-b:#ddd6fe;
   --radius:10px;--radius-sm:6px;
-  --shadow:0 1px 3px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.05);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg3);color:var(--text);min-height:100vh}
 .app{max-width:720px;margin:0 auto;padding:20px 16px 60px}
-
 .site-header{text-align:center;padding:24px 0 20px;border-bottom:1px solid var(--border);margin-bottom:20px}
 .site-header h1{font-size:21px;font-weight:700;margin-bottom:4px}
-.site-header p{font-size:12px;color:var(--text2)}
-.stage-legend{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
-.leg{display:flex;align-items:center;gap:4px;font-size:11px;color:var(--text2);background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:3px 9px}
-
+.site-header p{font-size:13px;color:var(--text2)}
+.stage-legend{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.leg{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text2);background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:3px 10px}
 .screen{display:none}.screen.active{display:block}
-
-/* NAV */
 .nav{display:flex;align-items:center;gap:10px;margin-bottom:16px}
 .back-btn{padding:6px 14px;border:1px solid var(--border2);border-radius:var(--radius-sm);font-size:13px;cursor:pointer;color:var(--text2);background:var(--bg);font-family:inherit;transition:all .15s}
 .back-btn:hover{background:var(--bg2);color:var(--text)}
@@ -39,80 +34,60 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .nb-1{background:var(--green-bg);color:var(--green);border:1px solid var(--green-b)}
 .nb-2{background:var(--yellow-bg);color:var(--yellow);border:1px solid var(--yellow-b)}
 .nb-3{background:var(--purple-bg);color:var(--purple);border:1px solid var(--purple-b)}
-
-/* HOME */
-.overall-bar{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:12px 16px;margin-bottom:16px;box-shadow:var(--shadow)}
+.overall-bar{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:12px 16px;margin-bottom:16px}
 .ob-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .ob-label{font-size:12px;font-weight:600;color:var(--text2)}
 .ob-pct{font-size:13px;font-weight:700;color:var(--blue)}
 .ob-track{height:6px;background:var(--bg2);border-radius:3px;overflow:hidden}
 .ob-fill{height:100%;background:var(--blue);border-radius:3px;transition:width .4s}
-
-/* GROUP */
-.group-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--text3);padding:14px 4px 6px}
-
-.essay-list{display:flex;flex-direction:column;gap:6px;margin-bottom:4px}
-.essay-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:border-color .15s}
+.essay-list{display:flex;flex-direction:column;gap:8px}
+.essay-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:border-color .15s}
 .essay-card:hover{border-color:var(--border2)}
-.ec-header{display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;user-select:none}
-.ec-id{font-size:11px;font-weight:600;color:var(--text3);min-width:56px}
-.ec-topic{font-size:13px;font-weight:600;flex:1;line-height:1.4}
-.ec-dots{display:flex;gap:3px}
-.ec-dot{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--border2);display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:var(--text3);transition:all .2s}
+.ec-header{display:flex;align-items:center;gap:12px;padding:13px 16px;cursor:pointer;user-select:none}
+.ec-id{font-size:11px;font-weight:600;color:var(--text3);min-width:58px}
+.ec-topic{font-size:14px;font-weight:600;flex:1}
+.ec-dots{display:flex;gap:4px}
+.ec-dot{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--border2);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--text3);transition:all .2s}
 .ec-dot.d0{background:var(--blue-bg);border-color:var(--blue);color:var(--blue)}
 .ec-dot.d1{background:var(--green-bg);border-color:var(--green);color:var(--green)}
 .ec-dot.d2{background:var(--yellow-bg);border-color:var(--yellow);color:var(--yellow)}
 .ec-dot.d3{background:var(--purple-bg);border-color:var(--purple);color:var(--purple)}
-.ec-picker{display:none;padding:10px 14px 12px;border-top:1px solid var(--border);gap:6px;flex-wrap:wrap;background:var(--bg3)}
+.ec-picker{display:none;padding:10px 16px 14px;border-top:1px solid var(--border);gap:6px;flex-wrap:wrap;background:var(--bg3)}
 .ec-picker.open{display:flex}
-.ep-btn{flex:1;min-width:130px;padding:8px 12px;border:1.5px solid var(--border2);border-radius:var(--radius-sm);background:var(--bg);font-family:inherit;font-size:12px;font-weight:600;cursor:pointer;text-align:left;transition:all .15s;color:var(--text2)}
+.ep-btn{flex:1;min-width:140px;padding:9px 12px;border:1.5px solid var(--border2);border-radius:var(--radius-sm);background:var(--bg);font-family:inherit;font-size:12px;font-weight:600;cursor:pointer;text-align:left;transition:all .15s;color:var(--text2)}
 .ep-btn small{display:block;font-weight:400;margin-top:2px;color:var(--text3);font-size:11px}
 .ep0{border-color:var(--blue-b);color:var(--blue)}.ep0:hover{background:var(--blue-bg)}
 .ep1{border-color:var(--green-b);color:var(--green)}.ep1:hover{background:var(--green-bg)}
 .ep2{border-color:var(--yellow-b);color:var(--yellow)}.ep2:hover{background:var(--yellow-bg)}
 .ep3{border-color:var(--purple-b);color:var(--purple)}.ep3:hover{background:var(--purple-bg)}
-
-/* CARD */
-.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin-bottom:14px}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:14px}
 .card-head{padding:12px 18px;background:var(--bg2);border-bottom:1px solid var(--border)}
 .card-head .ch-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;color:var(--text3);margin-bottom:3px}
 .card-head .ch-name{font-size:14px;font-weight:600}
 .card-body{padding:16px 18px}
-
-/* SLOT DOTS */
 .slot-dots{display:flex;gap:4px;margin-bottom:16px;flex-wrap:wrap}
-.sdot{width:28px;height:7px;border-radius:4px;background:var(--bg2);border:1px solid var(--border);cursor:pointer;transition:all .2s}
+.sdot{width:30px;height:7px;border-radius:4px;background:var(--bg2);border:1px solid var(--border);cursor:pointer;transition:all .2s}
 .sdot.cur{background:var(--blue);border-color:var(--blue)}
 .sdot.ok{background:var(--green);border-color:var(--green)}
 .sdot.fail{background:var(--red);border-color:var(--red)}
-
-/* HINT */
 .hint{font-size:12px;color:var(--text2);background:var(--blue-bg);border-left:3px solid var(--blue);border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:8px 12px;margin-bottom:14px;line-height:1.6}
-
-/* STORY CHAIN */
 .chain-wrap{display:flex;flex-direction:column;margin-bottom:14px}
 .chain-node{display:flex;gap:12px;align-items:flex-start}
-.chain-left{display:flex;flex-direction:column;align-items:center;width:28px;flex-shrink:0}
-.chain-bubble{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;border:2px solid}
+.chain-left{display:flex;flex-direction:column;align-items:center;width:30px;flex-shrink:0}
+.chain-bubble{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;border:2px solid}
 .cb-blue{background:var(--blue-bg);border-color:var(--blue);color:var(--blue)}
 .cb-green{background:var(--green-bg);border-color:var(--green);color:var(--green)}
 .cb-gray{background:var(--bg2);border-color:var(--border2);color:var(--text3)}
-.chain-line{width:2px;flex:1;min-height:12px;background:var(--border);margin:2px 0}
-.chain-content{flex:1;padding-bottom:12px}
+.chain-line{width:2px;flex:1;min-height:14px;background:var(--border);margin:2px 0}
+.chain-content{flex:1;padding-bottom:14px}
 .chain-slot{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--text3);margin-bottom:2px}
-.chain-vi{font-size:13px;font-weight:600;color:var(--text);line-height:1.5;margin-bottom:3px}
-.chain-en{font-size:11px;color:var(--text2);font-style:italic;line-height:1.5}
-
-/* STORY RECALL */
-.story-ta{width:100%;min-height:75px;background:var(--bg2);border:1.5px solid var(--border2);border-radius:var(--radius-sm);padding:10px 12px;font-family:inherit;font-size:13px;color:var(--text);outline:none;resize:none;transition:border .15s;line-height:1.7}
+.chain-vi{font-size:14px;font-weight:600;color:var(--text);line-height:1.5;margin-bottom:3px}
+.chain-en{font-size:12px;color:var(--text2);font-style:italic;line-height:1.5}
+.story-ta{width:100%;min-height:80px;background:var(--bg2);border:1.5px solid var(--border2);border-radius:var(--radius-sm);padding:10px 12px;font-family:inherit;font-size:13px;color:var(--text);outline:none;resize:none;transition:border .15s;line-height:1.7}
 .story-ta:focus{border-color:var(--blue)}
-
-/* REF BOX */
 .ref-box{font-size:13px;color:var(--text2);padding:10px 14px;background:var(--bg2);border-radius:var(--radius-sm);margin-bottom:12px;line-height:1.7}
 .ref-box strong{color:var(--text)}
-
-/* COPYWORK */
-.chunk-row{display:flex;gap:8px;align-items:center;margin-bottom:8px;padding:9px 12px;background:var(--bg2);border-radius:var(--radius-sm);border:1px solid var(--border)}
+.chunk-row{display:flex;gap:8px;align-items:center;margin-bottom:8px;padding:10px 12px;background:var(--bg2);border-radius:var(--radius-sm);border:1px solid var(--border)}
 .chunk-ref{font-size:13px;font-weight:600;flex:1;line-height:1.5}
 .chunk-col{flex:1}
 .chunk-inp{width:100%;background:var(--bg);border:1.5px solid var(--border2);border-radius:var(--radius-sm);padding:7px 10px;font-family:inherit;font-size:13px;color:var(--text);outline:none;transition:border .15s}
@@ -121,8 +96,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .chunk-inp.c-fail{border-color:var(--red);background:var(--red-bg)}
 .chunk-fb{font-size:11px;margin-top:3px}
 .chunk-fb.ok{color:var(--green)}.chunk-fb.no{color:var(--red)}
-
-/* GAPFILL */
 .gap-lvls{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap;align-items:center}
 .gap-lvls span{font-size:12px;color:var(--text3)}
 .glv{padding:4px 12px;border:1.5px solid var(--border2);border-radius:20px;font-size:12px;font-weight:600;cursor:pointer;background:var(--bg);color:var(--text2);font-family:inherit;transition:all .15s}
@@ -132,21 +105,15 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .ginp{border:none;border-bottom:2.5px solid var(--blue);background:transparent;font-family:inherit;font-size:15px;color:var(--blue);outline:none;min-width:50px;text-align:center;padding:0 3px;transition:border .15s}
 .ginp.g-ok{border-bottom-color:var(--green);color:var(--green)}
 .ginp.g-fail{border-bottom-color:var(--red);color:var(--red)}
-
-/* BLIND */
-.blind-ta{width:100%;min-height:80px;background:var(--bg2);border:1.5px solid var(--border2);border-radius:var(--radius-sm);padding:10px 12px;font-family:inherit;font-size:14px;color:var(--text);outline:none;resize:none;transition:border .15s;line-height:1.7}
+.blind-ta{width:100%;min-height:85px;background:var(--bg2);border:1.5px solid var(--border2);border-radius:var(--radius-sm);padding:10px 12px;font-family:inherit;font-size:14px;color:var(--text);outline:none;resize:none;transition:border .15s;line-height:1.7}
 .blind-ta:focus{border-color:var(--blue)}
 .diff-box{font-size:14px;line-height:2.2;padding:12px 14px;background:var(--bg2);border-radius:var(--radius-sm);margin-top:10px}
 .wok{color:var(--green);font-weight:600}
 .wfail{color:var(--red);text-decoration:underline;font-weight:600}
 .wmiss{color:var(--yellow);font-style:italic}
-
-/* SCORE */
 .score-line{display:flex;align-items:center;gap:10px;margin:10px 0 4px}
 .score-num{font-size:24px;font-weight:700}
 .score-msg{font-size:13px;color:var(--text2)}
-
-/* BUTTONS */
 .btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .btn{padding:9px 18px;border:1.5px solid var(--border2);border-radius:var(--radius-sm);font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;color:var(--text2);background:var(--bg);transition:all .15s}
 .btn:hover{background:var(--bg2);color:var(--text)}
@@ -154,306 +121,203 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .btn-blue:hover{background:#1d4ed8;color:#fff}
 .btn-green{border-color:var(--green);color:var(--green)}
 .btn-green:hover{background:var(--green-bg)}
-
-/* RESULT */
 .result-wrap{text-align:center;padding:28px 20px}
-.result-score{font-size:50px;font-weight:700;line-height:1;margin-bottom:4px}
-.result-sub{font-size:14px;color:var(--text2);margin-bottom:18px}
-.result-list{text-align:left;margin-top:14px;border-top:1px solid var(--border)}
-.rl-row{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--border)}
-.rl-row:last-child{border-bottom:none}
-.rl-icon{font-size:13px;flex-shrink:0;margin-top:2px}
+.result-score{font-size:52px;font-weight:700;line-height:1;margin-bottom:4px}
+.result-sub{font-size:14px;color:var(--text2);margin-bottom:20px}
+.result-list{text-align:left;margin-top:16px;border-top:1px solid var(--border)}
+.rl-row{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--border)}
+.rl-icon{font-size:14px;flex-shrink:0;margin-top:2px}
 .rl-slot{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px}
 .rl-txt{font-size:12px;color:var(--text);line-height:1.5}
-
-@media(max-width:480px){.app{padding:12px 10px 40px}.ep-btn{min-width:120px}.chain-en{display:none}}
 </style>
 </head>
 <body>
-<div class="app" id="app">
-  <div class="site-header">
-    <h1>🔗 Essay Trainer</h1>
-    <p>Story Chain + Word-for-Word · 22 bài PTE · 4 giai đoạn</p>
-    <div class="stage-legend">
-      <div class="leg">🔗 Story Chain</div>
-      <div class="leg">📖 Copywork</div>
-      <div class="leg">🔤 Gapfill</div>
-      <div class="leg">✍️ Blind Write</div>
-    </div>
+<div class="app">
+<div class="site-header">
+  <h1>✍️ Essay Trainer – 12 bài mới</h1>
+  <p>Story Chain + Copywork + Gapfill + Blind Write</p>
+  <div class="stage-legend">
+    <div class="leg">🔗 Story Chain</div>
+    <div class="leg">📖 Copywork</div>
+    <div class="leg">🔤 Gapfill</div>
+    <div class="leg">✍️ Blind Write</div>
   </div>
-  <div class="screen active" id="s-home"></div>
-  <div class="screen" id="s-train"></div>
-  <div class="screen" id="s-result"></div>
 </div>
-<script>
-const ESSAYS=[
-  // ── GROUP 1: Original 10 ──
-  {id:'WE0002',group:'Bộ 1',topic:'Public transport vs roads',
-  story:'Thành phố ô nhiễm → mình nghĩ xe công cộng là giải pháp → vì giảm tắc đường và khí thải → metro HCM là bằng chứng → còn phục vụ người không có xe → nhưng đường bộ cũng cần cho vùng xa → vì xe cứu thương cần đường → nên cần cân bằng cả hai',
-  slots:[
-    {label:'Background',text:'investing in better public transport networks is more beneficial than building more roads'},
-    {label:'Main viewpoint',text:'public transportation should be prioritised by the governments rather than building more roads'},
-    {label:'Reason 1',text:'it reduces traffic congestion and carbon emissions'},
-    {label:'Example',text:'efficient metro systems encourage commuters to leave their cars at home, reducing air pollution produced by private vehicles'},
-    {label:'Reason 2',text:'public transport can serve a larger population, including those who are not car owners'},
-    {label:'Opposite viewpoint',text:'building roads plays an important role in urban development'},
-    {label:'Counter example',text:'emergency services, such as ambulances, police, fire fighters, and delivery systems rely heavily on road networks'},
-    {label:'Conclusion',text:'we should strike a balance between investing in public transport and road systems'},
-  ]},
-  {id:'WE0003',group:'Bộ 1',topic:'Tourism in developing countries',
-  story:'Du lịch nhiều tranh cãi → mình thấy lợi nhiều hơn hại → vì tạo việc làm và thu nhập → khách sạn vận tải dịch vụ phát triển → còn bảo tồn văn hoá như Việt Nam → nhưng du lịch quá mức gây ô nhiễm → bãi biển rừng bị rác xâm chiếm → du lịch giúp kinh tế phát triển',
-  slots:[
-    {label:'Background',text:'the drawbacks of tourism are as considerable as its positive impacts for underdeveloped countries'},
-    {label:'Main viewpoint',text:'the advantages of tourism may outweigh its disadvantages'},
-    {label:'Reason 1',text:'it creates more jobs and generates more income for local citizens'},
-    {label:'Example',text:'tourism provides a lot of employment opportunities in sectors such as hotels, transportation, and services'},
-    {label:'Reason 2',text:'tourism also supports the preservation of cultural heritage in many countries, such as Vietnam'},
-    {label:'Opposite viewpoint',text:'tourism can cause some serious problems in developing countries'},
-    {label:'Counter example',text:'natural areas, such as beaches and forests, may be damaged when a large number of visitors leave waste behind'},
-    {label:'Conclusion',text:"tourism's impact on less developed countries is generally positive as it supports national economic development and increases living standards"},
-  ]},
-  {id:'WE0004',group:'Bộ 1',topic:"Building design & people's lives",
-  story:'Thiết kế toà nhà ảnh hưởng đời sống → ảnh hưởng rất lớn → vì ánh sáng không khí giúp sức khoẻ → văn phòng cửa sổ mở giúp sáng tạo → vật liệu mới cây xanh cải thiện môi trường → thiết kế tệ gây stress giảm năng suất → layout sai không an toàn dễ cháy → thiết kế ảnh hưởng sâu cần cân nhắc kỹ',
-  slots:[
-    {label:'Background',text:"building design affects people's lives"},
-    {label:'Main viewpoint',text:'design strongly influences how people work and live'},
-    {label:'Reason 1',text:'natural light, fresh air, and proper space help improve mental health and efficiency'},
-    {label:'Example',text:'offices with open layouts and windows often make employees more creative and productive at work'},
-    {label:'Reason 2',text:'advanced technologies, new construction materials and green spaces allow people to enjoy their living and working conditions'},
-    {label:'Opposite viewpoint',text:"poorly designed buildings can have negative impacts on people's well-being and performance"},
-    {label:'Counter example',text:'poorly designed layouts may not meet proper safety standards, which can increase the risk of accidents such as fires'},
-    {label:'Conclusion',text:'the design of buildings significantly affect how people work and live, and it is fundamental to consider the building plan carefully before construction'},
-  ]},
-  {id:'WE0006',group:'Bộ 1',topic:'Company reputation vs discounts',
-  story:'Uy tín hay khuyến mãi → chọn uy tín bền vững → khách hàng tin thương hiệu đáng tin → Nike đắt vẫn đông người mua → khủng hoảng vẫn giữ khách → nhưng khuyến mãi đôi lúc cần → giảm giá liên tục mất giá thương hiệu → ưu tiên chiến lược dài hạn',
-  slots:[
-    {label:'Background',text:'marketing should place more emphasis on the reputation of the company rather than short-term strategies like discounts and special offers'},
-    {label:'Main viewpoint',text:'companies need to emphasize building trust rather than short-term sales volume'},
-    {label:'Reason 1',text:'customers are more willing to pay for brands that they believe are reliable and ethical'},
-    {label:'Example',text:"many consumers are willing to pay more for Nike products due to the brand's global reputation and consistent quality"},
-    {label:'Reason 2',text:'companies with strong reputations are more likely to retain customers during times of economic crisis'},
-    {label:'Opposite viewpoint',text:'discounts and special offers may be useful in certain circumstances'},
-    {label:'Counter example',text:"frequent discounts may reduce the brand's value and customers' trust, which may lower profits in the long run"},
-    {label:'Conclusion',text:'companies should prioritize long-term over short-term strategies'},
-  ]},
-  {id:'WE0011',group:'Bộ 1',topic:'AI vs foreign language learning',
-  story:'AI có thể thay thế học ngoại ngữ → học ngoại ngữ vẫn cần → công ty quốc tế thích người đa ngữ → tiếng Anh và Trung có lợi thế → ngôn ngữ giúp kết nối trực tiếp → nhưng AI dịch ngày càng chuẩn → AI không hiểu ẩn dụ và sắc thái → AI không thể thay thế kỹ năng ngôn ngữ',
-  slots:[
-    {label:'Background',text:'artificial intelligence (AI) can replace language learning'},
-    {label:'Main viewpoint',text:'learning foreign languages is still important despite the rapid development of AI'},
-    {label:'Reason 1',text:'multilingual employees are preferred by international companies and they usually receive better career offers'},
-    {label:'Example',text:'a candidate who speaks both English and Chinese may have a competitive advantage when applying for positions in multinational corporations'},
-    {label:'Reason 2',text:'language skills allow direct communication without relying on technology, which improves personal connections in relationships'},
-    {label:'Opposite viewpoint',text:'AI may make language learning less relevant'},
-    {label:'Counter example',text:'AI translation tools often struggle to interpret metaphors or nuanced expressions, making it risky to rely solely on AI in important communication contexts'},
-    {label:'Conclusion',text:'AI cannot replace human language skills'},
-  ]},
-  {id:'WE0013',group:'Bộ 1',topic:'Experiential learning in education',
-  story:'Học qua trải nghiệm ngày càng phổ biến → học thực hành rất tốt → giúp học sinh có kỹ năng thực tế → thí nghiệm giúp giải quyết vấn đề tốt hơn → áp dụng kiến thức giúp hiểu sâu hơn → dạy truyền thống vẫn hiệu quả dễ đo lường → cách cũ hạn chế tư duy độc lập → học thực hành vượt trội hơn truyền thống',
-  slots:[
-    {label:'Background',text:'experiential learning is becoming more popular in formal education'},
-    {label:'Main viewpoint',text:'learning by doing is highly beneficial in high schools and colleges'},
-    {label:'Reason 1',text:'it helps students gain practical skills for their future jobs'},
-    {label:'Example',text:'students who often do experiments develop problem-solving skills and adapt better to future working environments'},
-    {label:'Reason 2',text:"experiential learning allows students to apply knowledge in real-life situations, which helps them better understand what they have learned in class"},
-    {label:'Opposite viewpoint',text:'traditional teaching is often more effective in high school or college because it delivers knowledge in a structured and easily measurable way'},
-    {label:'Counter example',text:"this approach may limit students' opportunities to develop practical skills and independent thinking, which are necessary in today's competitive market"},
-    {label:'Conclusion',text:'experiential learning is superior to traditional forms of learning, thanks to the hands-on experience and crucial soft skills it provides'},
-  ]},
-  {id:'WE0015',group:'Bộ 1',topic:'Work–life balance & time shortage',
-  story:'Làm việc nhiều lấy mất thời gian cá nhân → thiếu thời gian ngày càng phổ biến → áp lực kinh tế buộc làm thêm giờ → y tế nhà hàng trực dài kể cả cuối tuần → công nghệ khiến sếp liên lạc ngoài giờ → thiếu giờ nghỉ gây trầm cảm tim mạch → ít thời gian với người thân rạn nứt quan hệ → cần cân bằng công việc và cuộc sống',
-  slots:[
-    {label:'Background',text:'the time people spend working significantly limits their personal lives'},
-    {label:'Main viewpoint',text:"shortage of time is becoming more widespread in modern society with serious consequences on one's mental health and personal relationships"},
-    {label:'Reason 1',text:'economic pressure and job competition may force people to work longer hours in order to secure their income and their positions'},
-    {label:'Example',text:'in service industries such as healthcare and hospitality, employees must be present for long shifts, especially during holidays or weekends'},
-    {label:'Reason 2',text:'technology also allows employers to contact their employees outside official working hours, making it hard for people to obtain rest'},
-    {label:'Opposite viewpoint',text:'long working hours without breaks can negatively affect physical and mental health'},
-    {label:'Counter example',text:'when people do not have enough time for their loved ones, it can weaken family bonds and friendships'},
-    {label:'Conclusion',text:"long working hours can negatively affect both people's health and personal relationships, and individuals should make greater efforts to maintain a healthier work–life balance"},
-  ]},
-  {id:'WE0017',group:'Bộ 1',topic:'Historic vs modern buildings',
-  story:'Bảo tồn nhà cổ hay xây nhà mới → cả hai đều quan trọng ngang nhau → bảo tồn di sản giữ kết nối quá khứ → Hội An giúp người trẻ hiểu kiến trúc văn hóa → di tích hút khách du lịch quốc tế → đô thị hóa tạo nhu cầu nhà ở hiện đại → trùng tu tốn kém có thể gây thâm hụt → cần cân bằng bảo tồn và xây mới',
-  slots:[
-    {label:'Background',text:'governments should prioritize preserving historic buildings rather than investing in modern housing'},
-    {label:'Main viewpoint',text:'both historic and modern buildings are equally important and should receive equal attention'},
-    {label:'Reason 1',text:'preserving heritage can maintain our connection to the past'},
-    {label:'Example',text:"the conservation of Hoi An Ancient Town helps young Vietnamese people gain a clearer understanding of traditional architecture and the country's trading culture"},
-    {label:'Reason 2',text:'attractive landmarks can attract global tourists, which helps to develop national tourism and generates better income'},
-    {label:'Opposite viewpoint',text:'governments should allocate more resources to modern housing'},
-    {label:'Counter example',text:'renovating historic buildings often requires considerable financial investment, which may cause a budget deficit to spend on more urgent problems'},
-    {label:'Conclusion',text:'the government should strike a balance between conserving historic buildings and providing more modern buildings'},
-  ]},
-  {id:'WE0020',group:'Bộ 1',topic:'Classical theatre in high school',
-  story:'Nên học kịch cổ điển không → có cả lợi lẫn hại → tác phẩm cổ điển dạy tình yêu quyền lực xung đột → Shakespeare giúp hiểu động cơ nhân vật → còn học di sản văn hóa lịch sử ngôn ngữ → ngôn ngữ cổ khó hiểu dễ nhầm → học sinh chán nếu giáo viên dạy không hấp dẫn → dạy đúng cách lợi ích vượt trội',
-  slots:[
-    {label:'Background',text:'high school students should study classical theater plays'},
-    {label:'Main viewpoint',text:'the subject has both pros and cons for high school students'},
-    {label:'Reason 1',text:'these works explore timeless themes, such as love, power, and human conflict, which remain relevant today'},
-    {label:'Example',text:"through analysing Shakespeare, students learn to interpret characters' motivations and moral conflicts"},
-    {label:'Reason 2',text:'students also have the opportunities to learn more about cultural heritage and the historical development of language'},
-    {label:'Opposite viewpoint',text:'there are some problems that students may face when learning classical literature'},
-    {label:'Counter example',text:'students may disengage entirely from literature if these texts are not taught effectively'},
-    {label:'Conclusion',text:'with proper teaching methods, the benefits can outweigh the drawbacks of learning historical plays and works of theater in high schools'},
-  ]},
-  {id:'WE0021',group:'Bộ 1',topic:'Climate change responsibility',
-  story:'Ai chịu trách nhiệm biến đổi khí hậu → chính phủ dẫn đầu doanh nghiệp cá nhân cùng góp → chính phủ làm luật bắt buộc thay đổi → thuế carbon buộc công ty giảm khí thải → đầu tư năng lượng mặt trời và gió → nỗ lực cá nhân tiết kiệm năng lượng giảm nhựa → người tiêu dùng xanh ép công ty thay đổi → cân bằng vai trò của cả ba',
-  slots:[
-    {label:'Background',text:'whether governments, big companies or individuals should take the main responsibility for addressing climate change'},
-    {label:'Main viewpoint',text:'governments should lead but companies and individuals must also contribute'},
-    {label:'Reason 1',text:'they can introduce environmental regulations and policies that encourage both businesses and individuals to adopt more sustainable practices'},
-    {label:'Example',text:'some governments introduce carbon taxes to encourage companies to reduce greenhouse gas emissions and adopt more environmentally friendly production methods'},
-    {label:'Reason 2',text:'governments can provide financial support and develop infrastructure for renewable energy, such as solar and wind power'},
-    {label:'Opposite viewpoint',text:"individuals' collective efforts in saving energy, reducing plastics, and choosing sustainable food also matter"},
-    {label:'Counter example',text:'when consumers choose sustainable products, they can influence companies to adopt more environmentally responsible practices'},
-    {label:'Conclusion',text:'we should balance between the role of governments, businesses and citizens in addressing climate change'},
-  ]},
+<div class="screen active" id="s-home"></div>
+<div class="screen" id="s-train"></div>
+<div class="screen" id="s-result"></div>
+</div>
 
-  // ── GROUP 2: New 12 from photos ──
-  {id:'WE0030',group:'Bộ 2',topic:'City life vs countryside life',
-  story:'Thành thị hay nông thôn tốt hơn → mình thích sống ở thành phố → vì thành phố có nhiều cơ hội giáo dục việc làm → từng sống thành phố có đại học bệnh viện giao thông dễ dàng → cơ sở hạ tầng phát triển cải thiện cuộc sống → nhưng nông thôn không khí sạch nhịp sống chậm → vùng nông thôn thiếu tiện ích phải đi xa → thành phố phù hợp hơn cho người cần cơ hội',
-  slots:[
-    {label:'Background',text:'over whether city life or countryside living offers a better quality of life'},
-    {label:'Main viewpoint',text:'I prefer city life over countryside life'},
-    {label:'Reason 1',text:'city life offers more opportunities for education, employment, and personal development'},
-    {label:'Example',text:'when I lived in a city for my studies, I had easy access to universities, hospitals, part-time jobs, and public transport'},
-    {label:'Reason 2',text:'well-developed infrastructure in urban areas, such as public transport and healthcare services, can improve living conditions for residents'},
-    {label:'Opposite viewpoint',text:'the countryside offers better quality of life compared to cities'},
-    {label:'Counter example',text:'rural areas lack essential facilities and residents often need to travel long distances to reach hospitals, schools, and workplaces'},
-    {label:'Conclusion',text:'city life is more suitable for me, a person who values opportunities, convenience, and career progression'},
-  ]},
-  {id:'WE0034',group:'Bộ 2',topic:'Most pressing global problem',
-  story:'Vấn đề toàn cầu nào cấp bách nhất → biến đổi khí hậu là vấn đề cấp bách nhất → nhiệt độ tăng gây lũ hạn hán thời tiết cực đoan → nhiều thành phố ven biển có nguy cơ bị nhấn chìm → biến đổi khí hậu làm giảm năng suất nông nghiệp → chính phủ doanh nghiệp cần tài trợ chiến dịch nâng cao nhận thức → cá nhân tiết kiệm năng lượng giảm nhựa chọn thực phẩm bền vững → người tiêu dùng xanh ép công ty thay đổi → biến đổi khí hậu đe doạ nhất cần hành động ngay',
-  slots:[
-    {label:'Background',text:'over which global issue is the most urgent'},
-    {label:'Main viewpoint',text:'climate change is the most pressing problem for the world\'s inhabitants'},
-    {label:'Reason 1',text:'rising temperatures cause floods, droughts, and other extreme weather conditions'},
-    {label:'Example',text:'many coastal cities face the risk of being submerged due to sea-level rise'},
-    {label:'Reason 2',text:'changes in climate patterns may reduce agricultural productivity, which can lead to food shortages in many regions'},
-    {label:'Opposite viewpoint',text:'companies and governments can fund campaigns and programs to raise awareness about global warming, such as encouraging people to replace using fossil fuels with solar energy to reduce emissions in the atmosphere'},
-    {label:'Counter example',text:"individuals' efforts in saving energy, reducing plastics, and choosing sustainable food also matter — when consumers choose sustainable products, they can influence companies to adopt more environmentally responsible practices"},
-    {label:'Conclusion',text:'climate change is one of the most concerning global issues and it requires our immediate attention'},
-  ]},
-  {id:'WE0036',group:'Bộ 2',topic:'Medical technology – curse or blessing',
-  story:'Sống lâu hơn là phúc hay hoạ → công nghệ y tế là phúc lành → vắc-xin máy chẩn đoán phẫu thuật giảm tỷ lệ tử vong → bệnh ung thư phát hiện sớm tỷ lệ sống cao hơn → điều trị hiện đại giúp phục hồi nhanh sống khoẻ hơn → nhưng dân số già tạo áp lực hệ thống y tế phúc lợi → Australia Nhật đang đối mặt thách thức này → nâng tuổi nghỉ hưu có thể giải quyết thách thức đó',
-  slots:[
-    {label:'Background',text:'over whether living longer is a curse or a blessing'},
-    {label:'Main viewpoint',text:'medical technology is a blessing in human development'},
-    {label:'Reason 1',text:'technologies, such as vaccines, advanced diagnostic machines, and modern surgical procedures, have reduced mortality rates'},
-    {label:'Example',text:'cancer patients can achieve higher survival rates and have a higher chance of recovery by detecting the disease at an early stage'},
-    {label:'Reason 2',text:'modern treatments help people recover faster and live longer, healthier lives'},
-    {label:'Opposite viewpoint',text:'medical technology still creates some certain social challenges'},
-    {label:'Counter example',text:'ageing populations may lead to greater pressure on healthcare systems and social welfare, such as in Australia and Japan — however, these challenges can be managed through raising the retirement age'},
-    {label:'Conclusion',text:'advanced medical technology is a blessing because it enhances human survival and wellbeing'},
-  ]},
-  {id:'WE0042',group:'Bộ 2',topic:'Shorter working week to reduce unemployment',
-  story:'Thất nghiệp trong giới trẻ là vấn đề nghiêm trọng → cắt giờ làm giúp giải quyết thất nghiệp nhưng cần áp dụng cẩn thận → giảm giờ làm tạo thêm cơ hội việc làm → công ty cần tuyển thêm người để duy trì năng suất → còn giảm stress và cải thiện cân bằng công việc cuộc sống → nhưng rút ngắn tuần làm việc gây vấn đề kinh tế → thuê thêm người tăng chi phí lao động trong ngành chuyên môn cao → chính phủ cần cân bằng giới hạn giờ làm và duy trì năng suất',
-  slots:[
-    {label:'Background',text:'unemployment among young people is a serious problem'},
-    {label:'Main viewpoint',text:'cutting down on working days can help address the problem of unemployment, but it should be applied cautiously to the whole workforce to reduce unintended impacts'},
-    {label:'Reason 1',text:'this restriction of working hours may allow unemployed young people to enter the labour market'},
-    {label:'Example',text:'companies may need to hire additional staff to maintain productivity if full-time employees work fewer hours'},
-    {label:'Reason 2',text:'it also helps reduce work stress and improve work-life balance for existing employees'},
-    {label:'Opposite viewpoint',text:'shortening the working week may cause economic problems'},
-    {label:'Counter example',text:'hiring more workers may lead to higher labour costs in highly specialised industries — additionally, the policy should apply to the entire workforce and it should be combined with job training programs as unemployment affects all age groups'},
-    {label:'Conclusion',text:'governments should balance between limiting working hours and maintaining economic productivity'},
-  ]},
-  {id:'WE0044',group:'Bộ 2',topic:'Future of working hours',
-  story:'Tương lai người ta sẽ làm ít giờ hơn → công nghệ giảm giờ làm nhưng không phải mọi ngành → công nghệ và tự động hoá giúp nhân viên làm việc nhanh hơn → AI giúp viết email và biên bản họp → nhiều nhân viên muốn làm ít hơn để ưu tiên sức khoẻ → nhưng nhiều người vẫn cần làm nhiều giờ dù có công nghệ → áp lực kinh tế và cạnh tranh việc làm buộc làm thêm giờ → tương lai làm ít giờ hơn nhưng không phổ biến toàn cầu',
-  slots:[
-    {label:'Background',text:'people will work less hours in the future'},
-    {label:'Main viewpoint',text:'technological advances may reduce working hours, but not for all jobs or industries'},
-    {label:'Reason 1',text:'digital tools and automation have helped employees complete tasks faster than before'},
-    {label:'Example',text:'people can now use AI-powered tools to write emails and meeting minutes'},
-    {label:'Reason 2',text:'many employees prefer to spend less time at work as they increasingly prioritise their health and overall well-being'},
-    {label:'Opposite viewpoint',text:'many people will still need to work long hours despite technological progress'},
-    {label:'Counter example',text:'economic pressure and job competition may lead to stronger incentive to work longer hours in order to secure their income and their positions — in service industries, such as healthcare and hospitality, employees must be physically present for long shifts, especially during holidays or long weekends'},
-    {label:'Conclusion',text:'people will work fewer hours in the future, but this trend will not be universal'},
-  ]},
-  {id:'WE0046',group:'Bộ 2',topic:'Experience vs formal education',
-  story:'Kinh nghiệm là người thầy tốt nhất → kinh nghiệm có giá trị nhưng giáo dục lý thuyết cũng cần thiết → thực tế đòi hỏi ra quyết định ngay giúp thích nghi và tự tin → làm thêm khi học giúp phát triển giao tiếp và giải quyết vấn đề → học từ sai lầm giúp nhớ bài học sâu hơn → nhưng sách và giáo dục cấu trúc vẫn quan trọng → kiến thức nền tảng giúp thực hành hiệu quả hơn → trong y tế kỹ thuật lý thuyết phải có trước để tránh sai lầm nguy hiểm',
-  slots:[
-    {label:'Background',text:'experience is the best teacher'},
-    {label:'Main viewpoint',text:'while experience builds practical skills, formal education provides theoretical foundations, which are just as essential'},
-    {label:'Reason 1',text:'real-life situations require immediate decision-making, which strengthens individuals\' adaptability and confidence outside schools'},
-    {label:'Example',text:'when I got a part-time job while studying, I could develop communication and problem-solving skills necessary for my future jobs'},
-    {label:'Reason 2',text:'learning through mistakes allows individuals to remember lessons more deeply than through theoretical study'},
-    {label:'Opposite viewpoint',text:'books and formal education remain essential for structured learning'},
-    {label:'Counter example',text:'in fields such as medicine or engineering, theoretical knowledge must be learned before practical applications because it prevents life-threatening mistakes'},
-    {label:'Conclusion',text:'experience is an effective teacher, but it works best when combined with formal learning'},
-  ]},
-  {id:'WE0047',group:'Bộ 2',topic:'Digital media vs physical libraries',
-  story:'Thư viện đại học đang trở nên lỗi thời → nên kết hợp kỹ thuật số và truyền thống → tài nguyên kỹ thuật số giúp học tập hiệu quả và linh hoạt → sinh viên truy cập tạp chí ebook cơ sở dữ liệu mọi lúc mọi nơi → đại học giảm chi phí in ấn lưu trữ bảo trì → nhưng chỉ dùng kỹ thuật số ảnh hưởng chất lượng học → tài nguyên online gây mỏi mắt và phân tâm → thư viện còn là không gian yên tĩnh hỗ trợ tập trung nghiên cứu',
-  slots:[
-    {label:'Background',text:'university libraries are becoming obsolete in this digital age'},
-    {label:'Main viewpoint',text:'while digital media offers significant advantages, universities should not rely solely on digital resources but should instead maintain a balance between digital media and physical textbooks'},
-    {label:'Reason 1',text:'digital media provides greater accessibility and convenience for university students'},
-    {label:'Example',text:'students can access online learning resources, such as journals, e-books, and academic databases, anytime without visiting a physical library'},
-    {label:'Reason 2',text:'universities can reduce costs related to printing, storage, and physical maintenance of textbooks'},
-    {label:'Opposite viewpoint',text:'relying exclusively on digital media may negatively affect learning quality'},
-    {label:'Counter example',text:'engaging with online sources may lead to digital fatigue and constant online distractions that reduce students\' focus and comprehension, compared to reading physical books — additionally, libraries also serve as quiet academic spaces that support deep concentration and research culture'},
-    {label:'Conclusion',text:'universities should integrate digital resources with traditional libraries rather than replace them entirely'},
-  ]},
-  {id:'WE0061',group:'Bộ 2',topic:'Can laws change human behavior',
-  story:'Luật có thể thay đổi hành vi không → luật có thể thay đổi nhưng hiệu quả hạn chế nếu không có giáo dục → sợ hậu quả pháp lý khuyến khích người ta điều chỉnh hành vi → luật giao thông giảm tai nạn ở nhiều quốc gia → quy định nghiêm giảm tội phạm nghiêm trọng như giết người hiếp dâm → nhưng luật không thay đổi niềm tin sâu rễ và không có giáo dục → sợ phạt dẫn đến tìm kẽ hở → hành vi văn hoá như xả rác hút thuốc luật khó thay đổi → luật chỉ ảnh hưởng ngắn hạn cần kết hợp với giáo dục',
-  slots:[
-    {label:'Background',text:'over whether laws can change human behavior or have little influence'},
-    {label:'Main viewpoint',text:'laws may change behaviors, but their effects are limited without education'},
-    {label:'Reason 1',text:'fear of legal consequences such as financial fines or imprisonment encourages people to adjust their behaviors'},
-    {label:'Example',text:'traffic laws, such as seatbelt regulations and speed limits, have reduced road accidents in many countries'},
-    {label:'Reason 2',text:'strict regulations can reduce serious crimes such as murder or rape, as they might face the death penalty or lifetime imprisonment'},
-    {label:'Opposite viewpoint',text:"laws alone cannot change people's deeply-held beliefs and without education, people may only obey laws when they are being monitored"},
-    {label:'Counter example',text:'motivation by fear of punishment may lead people to search for loopholes in laws to achieve their goals — some behaviors such as littering or smoking are deeply influenced by culture and upbringing, which laws cannot easily change'},
-    {label:'Conclusion',text:'laws can only influence behavior in the short term, sustainable behavioral change requires a combination of laws and education'},
-  ]},
-  {id:'WE0063',group:'Bộ 2',topic:'Mass media influences society',
-  story:'Truyền thông đại chúng ảnh hưởng xã hội thế nào → truyền thông ảnh hưởng lớn nhưng không phải yếu tố duy nhất → tiếp xúc lặp lại với quan điểm nhất định định hình niềm tin thái độ → tin tức về chiến tranh Iran ảnh hưởng cách nhìn vấn đề chính trị → truyền thông đóng khung thông tin theo hướng lợi ích riêng → nhưng truyền thông không thể hoàn toàn quyết định tính cách → giá trị cá nhân nền tảng gia đình giáo dục ảnh hưởng nhiều hơn → người dùng ngày nay tiếp cận nhiều nguồn để so sánh → truyền thông ảnh hưởng mạnh nhưng phán đoán cá nhân và giáo dục hạn chế quyền lực',
-  slots:[
-    {label:'Background',text:'mass media, such as television, radio, and newspapers, plays an important role in modern society'},
-    {label:'Main viewpoint',text:'while mass media has a strong influence on how people form their opinions, it is not the only determining factor'},
-    {label:'Reason 1',text:'repeated exposure to certain viewpoints can shape people\'s beliefs and attitudes over time'},
-    {label:'Example',text:'news reports about the Iran war influence how people view political issues'},
-    {label:'Reason 2',text:'media outlets often frame information in specific ways for their own benefits, guiding audiences toward particular interpretations rather than balanced viewpoints'},
-    {label:'Opposite viewpoint',text:'mass media cannot completely determine people\'s character or opinions'},
-    {label:'Counter example',text:'personal values, family background, and education may lead to more impacts on one\'s opinions — people today also have access to diverse sources of information, allowing them to compare perspectives rather than accept one message blindly'},
-    {label:'Conclusion',text:'mass media, such as television, radio, and newspaper, has a strong influence on society, but personal judgment and education make the media\'s power limited'},
-  ]},
-  {id:'WE0064',group:'Bộ 2',topic:'Information revolution – pros and cons',
-  story:'Truyền thông đại chúng có lợi và hại → có cả tác động tích cực và tiêu cực → công nghệ truyền thông cho phép truy cập thông tin nhanh và kết nối xuyên khoảng cách → bạn bè gia đình giữ liên lạc qua Facebook Twitter dù sống xa → các nền tảng còn giúp cập nhật tin tức tài nguyên giáo dục khoa học → nhưng sử dụng rộng rãi truyền thông cũng gây nhiều bất lợi → lạm dụng mạng xã hội giảm năng suất và cảm giác cô đơn → thông tin sai lệch lan nhanh ảnh hưởng dư luận → nên dùng truyền thông một cách có ý thức để ngăn hậu quả xấu',
-  slots:[
-    {label:'Background',text:'over whether modern mass communication has benefited individuals and society'},
-    {label:'Main viewpoint',text:'the information revolution has both positive and negative consequences'},
-    {label:'Reason 1',text:'they allow people to access information quickly and stay connected across distances'},
-    {label:'Example',text:'friends and families can keep in touch through online platforms such as Facebook or Twitter even when they live far apart'},
-    {label:'Reason 2',text:'these platforms also allow individuals to easily keep up with global news, educational resources, and scientific knowledge within seconds'},
-    {label:'Opposite viewpoint',text:'the widespread use of modern mass communication also brings several drawbacks'},
-    {label:'Counter example',text:'the overuse of social media may lead to reduced productivity and feelings of isolation — because information can be shared quickly and widely, false or misleading news can easily circulate and influence public opinion'},
-    {label:'Conclusion',text:'we should use modern communication mindfully to prevent its harmful consequences'},
-  ]},
-  {id:'WE0078',group:'Bộ 2',topic:'AI as a new invention – impact on society',
-  story:'AI là một trong những phát minh phát triển nhanh nhất → AI có cả ưu và nhược điểm → AI có lợi cho giáo dục năng suất và y tế → ChatGPT giúp học sinh động não và làm rõ khái niệm phức tạp → AI hỗ trợ chẩn đoán bệnh bằng phân tích dữ liệu y tế → nhưng AI có thể gây tác động tiêu cực tương lai → tự động hoá thay thế lao động gây mất việc làm → dùng AI quá nhiều làm giảm tư duy phản biện → AI là phát minh mạnh mẽ cần dùng có trách nhiệm',
-  slots:[
-    {label:'Background',text:'artificial intelligence (AI) is one of the fastest-growing inventions in our technological world'},
-    {label:'Main viewpoint',text:'although AI plays a significant role in modern life, it has both advantages and disadvantages'},
-    {label:'Reason 1',text:'AI tools can provide instant explanations and automate simple tasks'},
-    {label:'Example',text:'ChatGPT can assist students in brainstorming essay ideas or clarifying complex concepts'},
-    {label:'Reason 2',text:'AI can support disease diagnosis in healthcare through analyzing medical data, which greatly improves treatment schemes'},
-    {label:'Opposite viewpoint',text:'AI may have negative impacts on society in the future'},
-    {label:'Counter example',text:'widespread use of AI may lead to job loss, as automation can replace human workforces due to lower error rates and lower costs — additionally, excessive use of AI can negatively reduce our critical thinking, leading to weakened problem-solving skills'},
-    {label:'Conclusion',text:'Artificial Intelligence is a powerful invention that benefits education, productivity, and healthcare, but it should be used responsibly to prevent job loss and overdependence'},
-  ]},
-  {id:'WE0081',group:'Bộ 2',topic:'Combining study and employment',
-  story:'Học sinh vừa học vừa làm được không → vừa học vừa làm được nếu quản lý thời gian tốt → làm thêm khi học giúp phát triển bản thân và tự lập tài chính → sinh viên làm thêm ở café cửa hàng giúp phát triển giao tiếp và trả học phí → có việc làm bán thời gian giúp tài chính bớt phụ thuộc gia đình → nhưng đi làm làm phân tâm sinh viên → làm nhiều giờ gây mệt mỏi và stress khó tập trung → mất cân bằng có thể nộp trễ hạn điểm thấp → sinh viên cần tự tìm cân bằng để tận dụng cả hai',
-  slots:[
-    {label:'Background',text:'students can combine learning and employment'},
-    {label:'Main viewpoint',text:'combining study and employment is possible with good time management'},
-    {label:'Reason 1',text:'students can gain practical skills and financial independence'},
-    {label:'Example',text:'many university students work part-time in cafes or shops to improve communication skills and support their tuition fees'},
-    {label:'Reason 2',text:'having part-time or casual jobs while studying can provide financial support to students and they can rely less on family support'},
-    {label:'Opposite viewpoint',text:'employment distracts students from their studies'},
-    {label:'Counter example',text:'long working hours may lead to tiredness and stress that can lower concentration — an imbalance towards working can result in late submissions and low grades, which can adversely influence academic performance'},
-    {label:'Conclusion',text:'students must find their own balance between working and learning to take advantage of both'},
-  ]},
+<script>
+const ESSAYS = [
+  {
+    id:'WE0030', topic:'City life vs countryside life', words:247,
+    story:'Thành phố hay nông thôn → mình thích sống ở thành phố hơn → vì thành phố có nhiều cơ hội giáo dục, việc làm và phát triển bản thân → khi sống ở thành phố mình dễ tiếp cận đại học, bệnh viện, việc làm thêm và giao thông công cộng → hạ tầng phát triển cải thiện điều kiện sống → nhưng nông thôn cũng có chất lượng sống tốt hơn → không khí sạch và nhịp sống chậm tốt cho sức khoẻ → tuy nhiên thiếu cơ sở hạ tầng, phải đi xa để đến bệnh viện và trường học → thành phố phù hợp hơn cho người coi trọng cơ hội và sự tiện lợi',
+    slots:[
+      {label:'(1) Background', text:'whether city life or countryside living offers a better quality of life'},
+      {label:'(2) Main viewpoint', text:'I prefer city life over countryside life'},
+      {label:'(3) Reason 1', text:'city life offers more opportunities for education, employment, and personal development'},
+      {label:'(4) Example', text:'when I lived in a city for my studies, I had easy access to universities, hospitals, part-time jobs, and public transport'},
+      {label:'(5) Reason 2', text:'well-developed infrastructure in urban areas, such as public transport and healthcare services, can improve living conditions for residents'},
+      {label:'(6) Opposite viewpoint', text:'the countryside offers better quality of life compared to cities'},
+      {label:'(7) Counter example', text:'rural areas lack essential facilities and residents often need to travel long distances to reach hospitals, schools, and workplaces'},
+      {label:'(8) Conclusion', text:'city life is more suitable for me, a person who values opportunities, convenience, and career progression'},
+    ]
+  },
+  {
+    id:'WE0034', topic:'Most pressing global problem', words:236,
+    story:'Vấn đề toàn cầu nào cấp bách nhất → mình nghĩ biến đổi khí hậu là nghiêm trọng nhất → vì nhiệt độ tăng gây lũ lụt, hạn hán và thời tiết cực đoan → nhiều thành phố ven biển có nguy cơ bị nhấn chìm do nước biển dâng → thay đổi khí hậu làm giảm năng suất nông nghiệp dẫn đến thiếu lương thực → các công ty và chính phủ cần tài trợ chiến dịch nâng cao nhận thức về nóng lên toàn cầu → nỗ lực của cá nhân tiết kiệm năng lượng giảm nhựa cũng quan trọng → khi người tiêu dùng chọn sản phẩm bền vững họ tác động đến doanh nghiệp → biến đổi khí hậu cần được giải quyết ngay lập tức',
+    slots:[
+      {label:'(1) Background', text:'over which global issue is the most urgent'},
+      {label:'(2) Main viewpoint', text:'climate change is the most pressing problem for the world\'s inhabitants'},
+      {label:'(3) Reason 1', text:'rising temperatures cause floods, droughts, and other extreme weather conditions'},
+      {label:'(4) Example', text:'many coastal cities face the risk of being submerged due to sea-level rise'},
+      {label:'(5) Reason 2', text:'changes in climate patterns may reduce agricultural productivity, which can lead to food shortages in many regions'},
+      {label:'(6) Solution 1', text:'companies and governments can fund campaigns and programs to raise awareness about global warming, such as encouraging people to replace using fossil fuels with solar energy to reduce emissions in the atmosphere'},
+      {label:'(7) Solution 2', text:'individuals\' efforts in saving energy, reducing plastics, and choosing sustainable food also matter'},
+      {label:'(8) Solution example', text:'when consumers choose sustainable products, they can influence companies to adopt more environmentally responsible practices'},
+      {label:'(9) Conclusion', text:'climate change is one of the most concerning global issues and it requires our immediate attention'},
+    ]
+  },
+  {
+    id:'WE0036', topic:'Medical technology: curse or blessing', words:236,
+    story:'Công nghệ y tế kéo dài tuổi thọ là phước hay họa → mình thấy đó là phước lành → vì vaccine, máy chẩn đoán và phẫu thuật hiện đại giảm tỷ lệ tử vong → bệnh nhân ung thư có cơ hội sống cao hơn khi phát hiện sớm → phương pháp điều trị hiện đại giúp người hồi phục nhanh và sống lâu hơn → nhưng công nghệ y tế cũng tạo ra thách thức xã hội → dân số già làm tăng áp lực lên hệ thống y tế và phúc lợi như Úc và Nhật → tuy nhiên những thách thức này có thể được quản lý bằng cách tăng tuổi nghỉ hưu → công nghệ y tế tiên tiến là phước lành vì nâng cao khả năng sống sót của con người',
+    slots:[
+      {label:'(1) Background', text:'over whether living longer is a curse or a blessing'},
+      {label:'(2) Main viewpoint', text:'medical technology is a blessing in human development'},
+      {label:'(3) Reason 1', text:'technologies, such as vaccines, advanced diagnostic machines, and modern surgical procedures, have reduced mortality rates'},
+      {label:'(4) Example', text:'cancer patients can achieve higher survival rates and have a higher chance for recovery by detecting the disease at an early stage'},
+      {label:'(5) Reason 2', text:'modern treatments help people recover faster and live longer, healthier lives'},
+      {label:'(6) Opposite viewpoint', text:'medical technology still creates some certain social challenges'},
+      {label:'(7) Counter example', text:'these challenges can be managed through raising the retirement age'},
+      {label:'(8) Conclusion', text:'advanced medical technology is a blessing because it enhances human survival and wellbeing'},
+    ]
+  },
+  {
+    id:'WE0042', topic:'Shorter working week & unemployment', words:244,
+    story:'Thất nghiệp giới trẻ → mình nghĩ giảm giờ làm giúp nhưng cần áp dụng cẩn thận cho toàn lực lượng lao động → vì giảm giờ làm tạo thêm cơ hội việc làm → công ty cần tuyển thêm nhân viên để duy trì năng suất khi nhân viên làm ít giờ hơn → còn giúp giảm stress và cải thiện cân bằng công việc - cuộc sống → nhưng rút ngắn tuần làm việc có thể gây vấn đề kinh tế → tuyển thêm lao động làm tăng chi phí trong các ngành chuyên môn cao → chính sách nên áp dụng cho toàn bộ lực lượng lao động kết hợp với đào tạo nghề → chính phủ nên cân bằng giữa hạn chế giờ làm và duy trì năng suất kinh tế',
+    slots:[
+      {label:'(1) Background', text:'unemployment among young people is a serious problem'},
+      {label:'(2) Main viewpoint', text:'cutting down on working days can help address the problem of unemployment, but it should be applied cautiously to the whole workforce to reduce unintended impacts'},
+      {label:'(3) Reason 1', text:'this restriction of working hours may allow unemployed young people to enter the labour market'},
+      {label:'(4) Example', text:'companies may need to hire additional staff to maintain productivity if full-time employees work fewer hours'},
+      {label:'(5) Reason 2', text:'it also helps reduce work stress and improve work-life balance for existing employees'},
+      {label:'(6) Opposite viewpoint', text:'shortening the working week may cause economic problems'},
+      {label:'(7) Counter/Conclusion', text:'the policy should apply to the entire workforce and it should be combined with job training programs as unemployment affects all age groups'},
+    ]
+  },
+  {
+    id:'WE0044', topic:'People will work less hours in the future', words:257,
+    story:'Tương lai con người sẽ làm việc ít giờ hơn → mình đồng ý nhưng không phải tất cả mọi ngành → vì công nghệ và tự động hoá giúp hoàn thành công việc nhanh hơn → người ta có thể dùng AI để viết email và ghi biên bản họp → nhiều nhân viên muốn dành ít thời gian hơn ở văn phòng vì coi trọng sức khoẻ → nhưng nhiều người vẫn phải làm dài giờ dù có tiến bộ công nghệ → áp lực kinh tế và cạnh tranh việc làm khiến người ta làm thêm giờ để giữ thu nhập → ngành dịch vụ như y tế và nhà hàng phải có mặt ca dài kể cả ngày lễ → tương lai người ta sẽ làm ít giờ hơn nhưng xu hướng này không phổ quát',
+    slots:[
+      {label:'(1) Background', text:'people will work less hours in the future'},
+      {label:'(2) Main viewpoint', text:'technological advances may reduce working hours, but not for all jobs or industries'},
+      {label:'(3) Reason 1', text:'digital tools and automation have helped employees complete tasks faster than before'},
+      {label:'(4) Example', text:'people can now use AI-powered tools to write emails and meeting minutes'},
+      {label:'(5) Reason 2', text:'many employees prefer to spend less time at work as they increasingly prioritise their health and overall well-being'},
+      {label:'(6) Opposite viewpoint', text:'many people will still need to work long hours despite technological progress'},
+      {label:'(7) Counter example', text:'in service industries, such as healthcare and hospitality, employees must be physically present for long shifts, especially during holidays or long weekends'},
+      {label:'(8) Conclusion', text:'people will work fewer hours in the future, but this trend will not be universal'},
+    ]
+  },
+  {
+    id:'WE0046', topic:'Experience is the best teacher', words:234,
+    story:'Kinh nghiệm có phải là giáo viên tốt nhất không → mình thấy kinh nghiệm xây dựng kỹ năng thực tế nhưng giáo dục chính quy cung cấp nền tảng lý thuyết cũng quan trọng → vì tình huống thực tế đòi hỏi ra quyết định tức thì giúp tăng khả năng thích nghi và tự tin → khi làm việc bán thời gian lúc học mình phát triển được kỹ năng giao tiếp và giải quyết vấn đề → học qua sai lầm giúp ghi nhớ bài học sâu hơn học lý thuyết → nhưng sách và giáo dục chính quy vẫn cần thiết cho học tập có cấu trúc → hiểu biết kiến thức nền dẫn đến thực hành hiệu quả hơn → trong y học và kỹ thuật kiến thức lý thuyết phải học trước thực hành để tránh sai lầm nguy hiểm → kinh nghiệm là giáo viên hiệu quả nhưng hiệu quả nhất khi kết hợp với học chính quy',
+    slots:[
+      {label:'(1) Background', text:'experience is the best teacher'},
+      {label:'(2) Main viewpoint', text:'while experience builds practical skills, formal education provides theoretical foundations, which are just as essential'},
+      {label:'(3) Reason 1', text:'real-life situations require immediate decision-making, which strengthens individuals\' adaptability and confidence outside schools'},
+      {label:'(4) Example', text:'when I got a part-time job while studying, I could develop communication and problem-solving skills necessary for my future jobs'},
+      {label:'(5) Reason 2', text:'learning through mistakes allows individuals to remember lessons more deeply than through theoretical study'},
+      {label:'(6) Opposite viewpoint', text:'books and formal education remain essential for structured learning'},
+      {label:'(7) Counter example', text:'in fields such as medicine or engineering, theoretical knowledge must be learned before practical applications because it prevents life-threatening mistakes'},
+      {label:'(8) Conclusion', text:'experience is an effective teacher, but it works best when combined with formal learning'},
+    ]
+  },
+  {
+    id:'WE0047', topic:'Digital media vs physical library', words:252,
+    story:'Thư viện đại học đã lỗi thời trong kỷ nguyên số chưa → mình thấy số hoá có lợi thế lớn nhưng đại học không nên chỉ dựa vào tài nguyên số mà cần cân bằng → vì tài nguyên số cung cấp khả năng tiếp cận và sự tiện lợi cao hơn → sinh viên có thể truy cập tạp chí, sách điện tử và cơ sở dữ liệu bất cứ lúc nào mà không cần đến thư viện → đại học có thể giảm chi phí in ấn lưu trữ và bảo trì → nhưng chỉ dựa vào tài liệu số có thể ảnh hưởng xấu đến chất lượng học tập → tiếp xúc với nguồn trực tuyến dẫn đến mệt mỏi số và phân tâm làm giảm sự tập trung → thư viện còn là không gian học thuật yên tĩnh hỗ trợ tập trung sâu → đại học nên tích hợp tài nguyên số với thư viện truyền thống thay vì thay thế hoàn toàn',
+    slots:[
+      {label:'(1) Background', text:'university libraries are becoming obsolete in this digital age'},
+      {label:'(2) Main viewpoint', text:'while digital media offers significant advantages, universities should not rely solely on digital resources but should instead maintain a balance between digital media and physical textbooks'},
+      {label:'(3) Reason 1', text:'digital media provides greater accessibility and convenience for university students'},
+      {label:'(4) Example', text:'students can access online learning resources, such as journals, e-books, and academic databases, anytime without visiting a physical library'},
+      {label:'(5) Reason 2', text:'universities can reduce costs related to printing, storage, and physical maintenance of textbooks'},
+      {label:'(6) Opposite viewpoint', text:'relying exclusively on digital media may negatively affect learning quality'},
+      {label:'(7) Counter example', text:'libraries also serve as quiet academic spaces that support deep concentration and research culture'},
+      {label:'(8) Conclusion', text:'universities should integrate digital resources with traditional libraries rather than replace them entirely'},
+    ]
+  },
+  {
+    id:'WE0061', topic:'Laws & human behavior', words:275,
+    story:'Luật pháp có thể thay đổi hành vi con người không → mình thấy luật có thể thay đổi nhưng hiệu quả bị hạn chế nếu không có giáo dục → vì sợ hình phạt pháp lý như phạt tiền hoặc tù giam thúc đẩy người ta điều chỉnh hành vi → luật giao thông như quy định dây an toàn và giới hạn tốc độ đã giảm tai nạn ở nhiều quốc gia → quy định nghiêm ngặt có thể giảm tội phạm nghiêm trọng như giết người hoặc hiếp dâm → nhưng luật pháp không thể thay đổi niềm tin sâu xa và người ta chỉ tuân thủ khi bị giám sát → động lực từ sợ hình phạt khiến người ta tìm kẽ hở → một số hành vi như xả rác hoặc hút thuốc bị ảnh hưởng sâu bởi văn hoá mà luật khó thay đổi → luật chỉ ảnh hưởng hành vi ngắn hạn, thay đổi bền vững cần kết hợp luật và giáo dục',
+    slots:[
+      {label:'(1) Background', text:'over whether laws can change human behavior or have little influence'},
+      {label:'(2) Main viewpoint', text:'laws may change behaviors, but their effects are limited without education'},
+      {label:'(3) Reason 1', text:'fear of legal consequences such as financial fines or imprisonment encourages people to adjust their behaviors'},
+      {label:'(4) Example', text:'traffic laws, such as seatbelt regulations and speed limits, have reduced road accidents in many countries'},
+      {label:'(5) Reason 2', text:'strict regulations can reduce serious crimes such as murder or rape, as they might face the death penalty or lifetime imprisonment'},
+      {label:'(6) Opposite viewpoint', text:'laws alone cannot change people\'s deeply-held beliefs and without education, people may only obey laws when they are being monitored'},
+      {label:'(7) Counter example', text:'some behaviors such as littering or smoking are deeply influenced by culture and upbringing, which laws cannot easily change'},
+      {label:'(8) Conclusion', text:'laws can only influence behavior in the short term, sustainable behavioral change requires a combination of laws and education'},
+    ]
+  },
+  {
+    id:'WE0063', topic:'Mass media & society', words:268,
+    story:'Truyền thông đại chúng ảnh hưởng xã hội và hình thành quan điểm → mình thấy truyền thông có ảnh hưởng mạnh nhưng không phải yếu tố quyết định duy nhất → vì tiếp xúc liên tục với quan điểm nhất định có thể định hình niềm tin và thái độ theo thời gian → tin tức về chiến tranh Iran ảnh hưởng đến cách người dân nhìn nhận vấn đề chính trị → các cơ quan truyền thông thường đóng khung thông tin theo cách riêng để hướng khán giả đến cách diễn giải cụ thể → nhưng truyền thông đại chúng không thể hoàn toàn quyết định tính cách hoặc quan điểm của con người → các giá trị cá nhân, gia đình và giáo dục có tác động lớn hơn đến quan điểm của một người → ngày nay người ta cũng có thể tiếp cận nhiều nguồn thông tin đa dạng để so sánh quan điểm → truyền thông đại chúng có ảnh hưởng mạnh đến xã hội nhưng phán xét cá nhân và giáo dục làm hạn chế quyền lực của truyền thông',
+    slots:[
+      {label:'(1) Background', text:'mass media, such as television, radio, and newspapers, plays an important role in modern society'},
+      {label:'(2) Main viewpoint', text:'while mass media has a strong influence on how people form their opinions, it is not the only determining factor'},
+      {label:'(3) Reason 1', text:'repeated exposure to certain viewpoints can shape people\'s beliefs and attitudes over time'},
+      {label:'(4) Example', text:'news reports about the Iran war influence how people view political issues'},
+      {label:'(5) Reason 2', text:'media outlets often frame information in specific ways for their own benefits, guiding audiences toward particular interpretations rather than balanced viewpoints'},
+      {label:'(6) Opposite viewpoint', text:'mass media cannot completely determine people\'s character or opinions'},
+      {label:'(7) Counter example', text:'people today also have access to diverse sources of information, allowing them to compare perspectives rather than accept one message blindly'},
+      {label:'(8) Conclusion', text:'mass media, such as television, radio, and newspaper, has a strong influence on society, but personal judgment and education make the media\'s power limited'},
+    ]
+  },
+  {
+    id:'WE0064', topic:'Modern mass communication: pros & cons', words:238,
+    story:'Cách mạng thông tin qua truyền thông đại chúng hiện đại có cả tích cực lẫn tiêu cực → mình thấy cách mạng thông tin có cả hai mặt → vì công nghệ truyền thông hiện đại cho phép truy cập thông tin nhanh và kết nối qua khoảng cách → bạn bè và gia đình có thể giữ liên lạc qua Facebook hoặc Twitter dù sống xa nhau → các nền tảng này còn giúp cập nhật tin tức toàn cầu, tài nguyên giáo dục và kiến thức khoa học trong vài giây → nhưng việc sử dụng rộng rãi truyền thông đại chúng hiện đại cũng mang lại nhiều mặt hạn chế → lạm dụng mạng xã hội dẫn đến giảm năng suất và cảm giác cô đơn → vì thông tin có thể được chia sẻ nhanh và rộng, tin giả hoặc gây hiểu nhầm dễ lan truyền và ảnh hưởng dư luận → chúng ta nên sử dụng truyền thông hiện đại một cách có ý thức để ngăn hậu quả có hại',
+    slots:[
+      {label:'(1) Background', text:'over whether modern mass communication has benefited individuals and society'},
+      {label:'(2) Main viewpoint', text:'the information revolution has both positive and negative consequences'},
+      {label:'(3) Reason 1', text:'they allow people to access information quickly and stay connected across distances'},
+      {label:'(4) Example', text:'friends and families can keep in touch through online platforms such as Facebook or Twitter even when they live far apart'},
+      {label:'(5) Reason 2', text:'these platforms also allow individuals to easily keep up with global news, educational resources, and scientific knowledge within seconds'},
+      {label:'(6) Opposite viewpoint', text:'the widespread use of modern mass communication also brings several drawbacks'},
+      {label:'(7) Counter example', text:'because information can be shared quickly and widely, false or misleading news can easily circulate and influence public opinion'},
+      {label:'(8) Conclusion', text:'we should use modern communication mindfully to prevent its harmful consequences'},
+    ]
+  },
+  {
+    id:'WE0078', topic:'AI: impact on society', words:260,
+    story:'Trí tuệ nhân tạo là phát minh phát triển nhanh nhất → mình thấy AI có cả lợi thế lẫn bất lợi → vì AI cung cấp giải thích tức thì và tự động hoá các tác vụ đơn giản → ChatGPT có thể hỗ trợ học sinh brainstorm ý tưởng bài viết hoặc làm rõ khái niệm phức tạp → AI hỗ trợ chẩn đoán bệnh trong y tế qua phân tích dữ liệu y khoa cải thiện phương án điều trị → nhưng AI có thể ảnh hưởng tiêu cực đến xã hội trong tương lai → sử dụng AI rộng rãi có thể dẫn đến mất việc làm vì tự động hoá thay thế lực lượng lao động con người → sử dụng AI quá mức có thể làm giảm tư duy phản biện dẫn đến kỹ năng giải quyết vấn đề suy yếu → AI là phát minh mạnh mẽ mang lại lợi ích nhưng cần dùng có trách nhiệm',
+    slots:[
+      {label:'(1) Background', text:'artificial intelligence (AI) is one of the fastest-growing inventions in our technological world'},
+      {label:'(2) Main viewpoint', text:'although AI plays a significant role in modern life, it has both advantages and disadvantages'},
+      {label:'(3) Reason 1', text:'AI tools can provide instant explanations and automate simple tasks'},
+      {label:'(4) Example', text:'ChatGPT can assist students in brainstorming essay ideas or clarifying complex concepts'},
+      {label:'(5) Reason 2', text:'AI can support disease diagnosis in healthcare through analyzing medical data, which greatly improves treatment schemes'},
+      {label:'(6) Opposite viewpoint', text:'AI may have negative impacts on society in the future'},
+      {label:'(7) Counter example', text:'excessive use of AI can negatively reduce our critical thinking, leading to weakened problem-solving skills'},
+      {label:'(8) Conclusion', text:'Artificial Intelligence is a powerful invention that benefits education, productivity, and healthcare, but it should be used responsibly to prevent job loss and overdependence'},
+    ]
+  },
+  {
+    id:'WE0081', topic:'Combining study and employment', words:228,
+    story:'Học và làm việc cùng lúc có khả thi không → mình thấy kết hợp học và làm là khả thi với quản lý thời gian tốt → vì làm việc khi học giúp phát triển bản thân → sinh viên có thể có được kỹ năng thực tế và độc lập tài chính → nhiều sinh viên đại học làm bán thời gian ở quán cà phê hoặc cửa hàng để cải thiện kỹ năng giao tiếp và hỗ trợ học phí → có việc làm bán thời gian hoặc thời vụ khi học cung cấp hỗ trợ tài chính để ít phụ thuộc vào gia đình → nhưng đi làm làm xao nhãng học tập → làm giờ dài dẫn đến mệt mỏi và stress làm giảm khả năng tập trung → mất cân bằng về phía làm việc có thể dẫn đến nộp bài trễ và điểm thấp ảnh hưởng xấu đến kết quả học tập → sinh viên cần tìm sự cân bằng riêng giữa làm việc và học tập để tận dụng cả hai',
+    slots:[
+      {label:'(1) Background', text:'students can combine learning and employment'},
+      {label:'(2) Main viewpoint', text:'combining study and employment is possible with good time management'},
+      {label:'(3) Reason 1', text:'students can gain practical skills and financial independence'},
+      {label:'(4) Example', text:'many university students work part-time in cafes or shops to improve communication skills and support their tuition fees'},
+      {label:'(5) Reason 2', text:'having part-time or casual jobs while studying can provide financial support to students and they can rely less on family support'},
+      {label:'(6) Opposite viewpoint', text:'employment distracts students from their studies'},
+      {label:'(7) Counter example', text:'an imbalance towards working can result in late submissions and low grades, which can adversely influence academic performance'},
+      {label:'(8) Conclusion', text:'students must find their own balance between working and learning to take advantage of both'},
+    ]
+  },
 ];
 
 const STAGES=[
@@ -464,14 +328,14 @@ const STAGES=[
 ];
 
 let S={
-  prog:JSON.parse(localStorage.getItem('et2_prog')||'{}'),
+  prog:JSON.parse(localStorage.getItem('et12_prog')||'{}'),
   openEssay:null,curEssay:null,curStage:0,curSlot:0,
   slotResults:[],gapLevel:2,
   chunkState:{},gapState:{},
   blindTxt:'',blindChecked:false,
   storyRecall:'',storyChecked:false,
 };
-function save(){localStorage.setItem('et2_prog',JSON.stringify(S.prog));}
+function save(){localStorage.setItem('et12_prog',JSON.stringify(S.prog));}
 function getP(id){return S.prog[id]||(S.prog[id]={});}
 function norm(s){return s.trim().toLowerCase().replace(/['']/g,"'").replace(/\s+/g,' ');}
 function scoreWord(u,r){
@@ -486,16 +350,35 @@ function wordDiff(u,r){
   return rw.map((rw2,i)=>{
     const uw2=uw[i]||'';
     const cl=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
-    if(!uw2)return`<span class="wmiss">[${rw2}]</span>`;
-    if(cl(uw2)===cl(rw2))return`<span class="wok">${rw2}</span>`;
-    return`<span class="wfail">${rw2}</span>`;
+    if(!uw2)return `<span class="wmiss">[${rw2}]</span>`;
+    if(cl(uw2)===cl(rw2))return `<span class="wok">${rw2}</span>`;
+    return `<span class="wfail">${rw2}</span>`;
   }).join(' ');
 }
+
+// Smart chunking by meaning: split at commas, conjunctions, prepositions
 function mkChunks(txt){
-  const ws=txt.split(' ');const out=[];let cur=[];
-  ws.forEach((w,i)=>{cur.push(w);if(cur.length>=4||i===ws.length-1){out.push(cur.join(' '));cur=[];}});
-  return out;
+  // Split at natural boundaries: comma, semicolon, "and"/"but"/"which"/"that"/"because"/"such as"/"as"
+  const parts=txt.split(/(?<=,\s)|(?=\band\b|\bbut\b|\bwhich\b|\bthat\b|\bbecause\b|\bsuch as\b|\bwhere\b|\bwhen\b|\bhowever\b)/);
+  const chunks=[];
+  let cur='';
+  parts.forEach(p=>{
+    cur=(cur+p).trim();
+    if(cur.split(' ').length>=4){chunks.push(cur);cur='';}
+  });
+  if(cur.trim())chunks.push(cur.trim());
+  // merge very short chunks with next
+  const merged=[];
+  chunks.forEach((c,i)=>{
+    if(c.split(' ').length<=2&&i<chunks.length-1){
+      chunks[i+1]=c+' '+chunks[i+1];
+    } else {
+      merged.push(c);
+    }
+  });
+  return merged.length?merged:[txt];
 }
+
 function mkGaps(txt,lv){
   const pct=lv===1?0.2:lv===2?0.5:0.8;
   const ws=txt.split(' ');
@@ -506,35 +389,27 @@ function mkGaps(txt,lv){
 
 function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0);}
 
-/* HOME */
 function renderHome(){
   const el=document.getElementById('s-home');
   const total=ESSAYS.length*4;
   const done=ESSAYS.reduce((a,e)=>{const p=getP(e.id);return a+[0,1,2,3].filter(i=>p[i]).length;},0);
   const pct=Math.round(done/total*100);
   let h=`<div class="overall-bar">
-    <div class="ob-top"><span class="ob-label">Tiến độ tổng thể</span><span class="ob-pct">${done}/${total} giai đoạn · ${pct}%</span></div>
+    <div class="ob-top"><span class="ob-label">Tiến độ tổng thể</span><span class="ob-pct">${done}/${total} · ${pct}%</span></div>
     <div class="ob-track"><div class="ob-fill" style="width:${pct}%"></div></div>
-  </div>`;
-
-  const groups=['Bộ 1','Bộ 2'];
-  groups.forEach(g=>{
-    const list=ESSAYS.filter(e=>e.group===g);
-    h+=`<div class="group-label">${g} — ${list.length} bài</div><div class="essay-list">`;
-    list.forEach(e=>{
-      const p=getP(e.id);const open=S.openEssay===e.id;
-      h+=`<div class="essay-card"><div class="ec-header" data-eid="${e.id}">
-        <span class="ec-id">${e.id}</span>
-        <span class="ec-topic">${e.topic}</span>
-        <div class="ec-dots">${STAGES.map((_,i)=>`<div class="ec-dot${p[i]?' d'+i:''}">${i+1}</div>`).join('')}</div>
-      </div>
-      <div class="ec-picker${open?' open':''}">
-        ${STAGES.map((st,i)=>`<button class="ep-btn ep${i}" data-eid="${e.id}" data-st="${i}">${st.icon} ${st.name}<small>${st.sub}</small></button>`).join('')}
-      </div></div>`;
-    });
-    h+=`</div>`;
+  </div><div class="essay-list">`;
+  ESSAYS.forEach(e=>{
+    const p=getP(e.id);const open=S.openEssay===e.id;
+    h+=`<div class="essay-card"><div class="ec-header" data-eid="${e.id}">
+      <span class="ec-id">${e.id}</span>
+      <span class="ec-topic">${e.topic}</span>
+      <div class="ec-dots">${STAGES.map((_,i)=>`<div class="ec-dot${p[i]?' d'+i:''}">${i+1}</div>`).join('')}</div>
+    </div>
+    <div class="ec-picker${open?' open':''}">
+      ${STAGES.map((st,i)=>`<button class="ep-btn ep${i}" data-eid="${e.id}" data-st="${i}">${st.icon} ${st.name}<small>${st.sub}</small></button>`).join('')}
+    </div></div>`;
   });
-
+  h+=`</div>`;
   el.innerHTML=h;
   el.querySelectorAll('.ec-header').forEach(r=>r.addEventListener('click',()=>{S.openEssay=S.openEssay===r.dataset.eid?null:r.dataset.eid;renderHome();}));
   el.querySelectorAll('.ep-btn[data-st]').forEach(b=>b.addEventListener('click',ev=>{ev.stopPropagation();startSession(b.dataset.eid,parseInt(b.dataset.st));}));
@@ -549,7 +424,6 @@ function startSession(eid,stage){
   show('s-train');renderTrain();
 }
 
-/* TRAIN */
 function renderTrain(){
   const e=S.curEssay,st=S.curStage,stInfo=STAGES[st];
   const el=document.getElementById('s-train');
@@ -557,7 +431,11 @@ function renderTrain(){
   let dots='';
   if(st>0){
     dots='<div class="slot-dots">';
-    e.slots.forEach((_,i)=>{const r=S.slotResults[i];const c=i===S.curSlot?'cur':r===true?'ok':r===false?'fail':'';dots+=`<div class="sdot${c?' '+c:''}" data-si="${i}"></div>`;});
+    e.slots.forEach((_,i)=>{
+      const r=S.slotResults[i];
+      const c=i===S.curSlot?'cur':r===true?'ok':r===false?'fail':'';
+      dots+=`<div class="sdot${c?' '+c:''}" data-si="${i}"></div>`;
+    });
     dots+='</div>';
   }
   let h=`<div class="nav">
@@ -566,7 +444,7 @@ function renderTrain(){
     <div class="nav-badge nb-${st}">GĐ ${st+1}</div>
   </div>${dots}`;
   const cardLabel=st===0?'Toàn bài':`Ô ${S.curSlot+1} / ${e.slots.length}`;
-  const cardName=st===0?'Nhớ câu chuyện → nhớ 8 ý':slot.label;
+  const cardName=st===0?'Nhớ câu chuyện → nhớ từng ô':slot.label;
   h+=`<div class="card"><div class="card-head"><div class="ch-label">${cardLabel}</div><div class="ch-name">${cardName}</div></div><div class="card-body" id="cb"></div></div>`;
   el.innerHTML=h;
   document.getElementById('bkHome').addEventListener('click',()=>{show('s-home');renderHome();});
@@ -577,21 +455,29 @@ function renderTrain(){
   else renderBlind();
 }
 
-/* STORY */
 function renderStory(){
-  const e=S.curEssay;const nodes=e.story.split(' → ');const el=document.getElementById('cb');
-  let h=`<div class="hint">📖 Đọc chuỗi 3 lần to → che lại → kể lại bằng tiếng Việt bên dưới.</div><div class="chain-wrap">`;
+  const e=S.curEssay;
+  const nodes=e.story.split(' → ');
+  const el=document.getElementById('cb');
+  let h=`<div class="hint">📖 Đọc chuỗi 3 lần to → che lại → kể lại bằng tiếng Việt.</div><div class="chain-wrap">`;
   nodes.forEach((n,i)=>{
-    const sl=e.slots[i];const cbCls=i===0?'cb-blue':i===nodes.length-1?'cb-green':'cb-gray';
-    h+=`<div class="chain-node"><div class="chain-left"><div class="chain-bubble ${cbCls}">${i+1}</div>${i<nodes.length-1?'<div class="chain-line"></div>':''}</div>
-    <div class="chain-content"><div class="chain-slot">${sl?sl.label:''}</div><div class="chain-vi">${n}</div>${sl?`<div class="chain-en">↳ ${sl.text}</div>`:''}</div></div>`;
+    const sl=e.slots[i];
+    const cbCls=i===0?'cb-blue':i===nodes.length-1?'cb-green':'cb-gray';
+    h+=`<div class="chain-node">
+      <div class="chain-left"><div class="chain-bubble ${cbCls}">${i+1}</div>${i<nodes.length-1?'<div class="chain-line"></div>':''}</div>
+      <div class="chain-content">
+        <div class="chain-slot">${sl?sl.label:''}</div>
+        <div class="chain-vi">${n}</div>
+        ${sl?`<div class="chain-en">↳ ${sl.text}</div>`:''}
+      </div>
+    </div>`;
   });
   h+=`</div>`;
   if(!S.storyChecked){
     h+=`<div style="font-size:12px;font-weight:600;color:var(--text2);margin-bottom:6px">Kể lại câu chuyện (tiếng Việt) — không nhìn:</div>
-    <textarea class="story-ta" id="storyTA" placeholder="Kể lại 8 ý theo thứ tự...">${S.storyRecall}</textarea>`;
+    <textarea class="story-ta" id="storyTA" placeholder="Kể lại theo thứ tự...">${S.storyRecall}</textarea>`;
   } else {
-    h+=`<div style="font-size:13px;font-weight:600;color:var(--green);padding:10px 0">✓ Đã nhớ câu chuyện! Sang Copywork để luyện từng chữ.</div>`;
+    h+=`<div style="font-size:13px;font-weight:600;color:var(--green);padding:10px 0">✓ Đã nhớ! Sang Copywork để luyện từng chữ.</div>`;
   }
   h+=`<div class="btn-row">
     ${!S.storyChecked?`<button class="btn btn-blue" id="chkStory">✓ Đã kể xong</button>`:''}
@@ -599,54 +485,80 @@ function renderStory(){
     ${S.storyChecked?`<button class="btn" id="retryStory">↺ Nhắc lại</button>`:''}
   </div>`;
   el.innerHTML=h;
-  const ta=document.getElementById('storyTA');if(ta)ta.addEventListener('input',()=>{S.storyRecall=ta.value;});
-  document.getElementById('chkStory')?.addEventListener('click',()=>{const t=document.getElementById('storyTA');if(t)S.storyRecall=t.value;S.storyChecked=true;S.slotResults=[true];const p=getP(S.curEssay.id);p[0]=true;save();renderStory();});
+  const ta=document.getElementById('storyTA');
+  if(ta)ta.addEventListener('input',()=>{S.storyRecall=ta.value;});
+  document.getElementById('chkStory')?.addEventListener('click',()=>{
+    const t=document.getElementById('storyTA');if(t)S.storyRecall=t.value;
+    S.storyChecked=true;S.slotResults=[true];
+    getP(S.curEssay.id)[0]=true;save();renderStory();
+  });
   document.getElementById('retryStory')?.addEventListener('click',()=>{S.storyRecall='';S.storyChecked=false;renderStory();});
   document.getElementById('goNext')?.addEventListener('click',()=>finishSession());
 }
 
-/* COPYWORK */
 function renderCopywork(){
-  const slot=S.curEssay.slots[S.curSlot];const si=S.curSlot;
+  const slot=S.curEssay.slots[S.curSlot];
+  const si=S.curSlot;
   if(!S.chunkState[si])S.chunkState[si]={cks:mkChunks(slot.text),inputs:{},checked:{}};
-  const cs=S.chunkState[si];const el=document.getElementById('cb');
-  let h=`<div class="hint">Đọc từng cụm → nhìn đi → gõ lại từ trí nhớ. Không nhìn khi đang gõ!</div>
+  const cs=S.chunkState[si];
+  const el=document.getElementById('cb');
+  let h=`<div class="hint">Đọc từng cụm theo nghĩa → nhìn đi → gõ lại từ trí nhớ!</div>
   <div class="ref-box">Câu gốc: <strong>${slot.text}</strong></div>`;
   cs.cks.forEach((ck,ci)=>{
     const inp=cs.inputs[ci]||'',chk=cs.checked[ci];
     const ok=chk&&norm(inp)===norm(ck),fail=chk&&norm(inp)!==norm(ck);
-    h+=`<div class="chunk-row"><div class="chunk-ref">${ci+1}. ${ck}</div>
-    <div class="chunk-col"><input class="chunk-inp${ok?' c-ok':fail?' c-fail':''}" id="ci${ci}" value="${inp}" placeholder="Gõ lại cụm ${ci+1}..." autocomplete="off" spellcheck="false"/>
-    ${chk?`<div class="chunk-fb ${ok?'ok':'no'}">${ok?'✓ Đúng':'✗ Sai — thử lại'}</div>`:''}</div></div>`;
+    h+=`<div class="chunk-row">
+      <div class="chunk-ref">${ci+1}. ${ck}</div>
+      <div class="chunk-col">
+        <input class="chunk-inp${ok?' c-ok':fail?' c-fail':''}" id="ci${ci}" value="${inp}" placeholder="Gõ lại cụm ${ci+1}..." autocomplete="off" spellcheck="false"/>
+        ${chk?`<div class="chunk-fb ${ok?'ok':'no'}">${ok?'✓ Đúng':'✗ Sai'}</div>`:''}
+      </div>
+    </div>`;
   });
   const allChk=cs.cks.every((_,ci)=>cs.checked[ci]);
   const allOk=cs.cks.every((_,ci)=>norm(cs.inputs[ci]||'')===norm(cs.cks[ci]));
-  h+=`<div class="btn-row"><button class="btn btn-blue" id="chkCopy">✓ Kiểm tra</button>
+  h+=`<div class="btn-row">
+    <button class="btn btn-blue" id="chkCopy">✓ Kiểm tra</button>
     ${allChk&&!allOk?`<button class="btn" id="retryCopy">↺ Thử lại chỗ sai</button>`:''}
-    ${allChk&&allOk?`<button class="btn btn-green" id="nxtCopy">→ Câu tiếp theo</button>`:''}
+    ${allChk&&allOk?`<button class="btn btn-green" id="nxtCopy">→ Câu tiếp</button>`:''}
   </div>`;
   el.innerHTML=h;
   cs.cks.forEach((_,ci)=>{const i=document.getElementById(`ci${ci}`);if(i)i.addEventListener('input',()=>{cs.inputs[ci]=i.value;});});
-  document.getElementById('chkCopy')?.addEventListener('click',()=>{cs.cks.forEach((_,ci)=>{const i=document.getElementById(`ci${ci}`);if(i)cs.inputs[ci]=i.value;cs.checked[ci]=true;});S.slotResults[S.curSlot]=cs.cks.every((_,ci)=>norm(cs.inputs[ci]||'')===norm(cs.cks[ci]));renderCopywork();});
-  document.getElementById('retryCopy')?.addEventListener('click',()=>{cs.cks.forEach((_,ci)=>{if(norm(cs.inputs[ci]||'')!==norm(cs.cks[ci])){cs.inputs[ci]='';cs.checked[ci]=false;}});renderCopywork();});
+  document.getElementById('chkCopy')?.addEventListener('click',()=>{
+    cs.cks.forEach((_,ci)=>{const i=document.getElementById(`ci${ci}`);if(i)cs.inputs[ci]=i.value;cs.checked[ci]=true;});
+    S.slotResults[S.curSlot]=cs.cks.every((_,ci)=>norm(cs.inputs[ci]||'')===norm(cs.cks[ci]));
+    renderCopywork();
+  });
+  document.getElementById('retryCopy')?.addEventListener('click',()=>{
+    cs.cks.forEach((_,ci)=>{if(norm(cs.inputs[ci]||'')!==norm(cs.cks[ci])){cs.inputs[ci]='';cs.checked[ci]=false;}});
+    renderCopywork();
+  });
   document.getElementById('nxtCopy')?.addEventListener('click',()=>nextSlot());
 }
 
-/* GAPFILL */
 function renderGapfill(){
-  const slot=S.curEssay.slots[S.curSlot];const si=S.curSlot;
+  const slot=S.curEssay.slots[S.curSlot];
+  const si=S.curSlot;
   if(!S.gapState[si]||S.gapState[si].lv!==S.gapLevel)S.gapState[si]={gaps:mkGaps(slot.text,S.gapLevel),lv:S.gapLevel,inp:{},checked:false};
-  const gd=S.gapState[si];const el=document.getElementById('cb');
+  const gd=S.gapState[si];
+  const el=document.getElementById('cb');
   let h=`<div class="gap-lvls"><span>Độ khó:</span>
-    ${[1,2,3].map(lv=>`<button class="glv${S.gapLevel===lv?' active':''}" data-lv="${lv}">${lv===1?'Dễ (20%)':lv===2?'Vừa (50%)':'Khó (80%)'}</button>`).join('')}
-  </div><div class="hint">Điền đúng từng chữ vào ô trống. Chú ý viết hoa/thường!</div>
-  <div class="gap-sent">`;
+    ${[1,2,3].map(lv=>`<button class="glv${S.gapLevel===lv?' active':''}" data-lv="${lv}">${lv===1?'Dễ 20%':lv===2?'Vừa 50%':'Khó 80%'}</button>`).join('')}
+  </div><div class="hint">Điền đúng từng chữ vào ô trống!</div><div class="gap-sent">`;
   gd.gaps.forEach((g,gi)=>{
     if(!g.hide){h+=`<span>${g.w} </span>`;}
-    else{const v=gd.inp[gi]||'';const w=Math.max(55,g.w.length*12);const cls=gd.checked?(norm(v)===norm(g.w)?'g-ok':'g-fail'):'';h+=`<input class="ginp ${cls}" id="gp${gi}" value="${v}" style="width:${w}px" autocomplete="off" spellcheck="false"/> `;}
+    else{
+      const v=gd.inp[gi]||'';
+      const w=Math.max(55,g.w.length*12);
+      const cls=gd.checked?(norm(v)===norm(g.w)?'g-ok':'g-fail'):'';
+      h+=`<input class="ginp ${cls}" id="gp${gi}" value="${v}" style="width:${w}px" autocomplete="off" spellcheck="false"/> `;
+    }
   });
   h+=`</div>`;
-  if(gd.checked){const wrongs=gd.gaps.filter((g,gi)=>g.hide&&norm(gd.inp[gi]||'')!==norm(g.w));h+=`<div style="font-size:13px;font-weight:600;color:${wrongs.length?'var(--red)':'var(--green)'};margin-bottom:8px">${wrongs.length?`✗ Sai ${wrongs.length} từ: ${wrongs.map(g=>`<u>${g.w}</u>`).join(', ')}`:'✓ Hoàn toàn chính xác!'}</div>`;}
+  if(gd.checked){
+    const wrongs=gd.gaps.filter((g,gi)=>g.hide&&norm(gd.inp[gi]||'')!==norm(g.w));
+    h+=`<div style="font-size:13px;font-weight:600;margin-bottom:8px;color:${wrongs.length?'var(--red)':'var(--green)'}">${wrongs.length?`✗ Sai ${wrongs.length} từ: ${wrongs.map(g=>`<u>${g.w}</u>`).join(', ')}`:'✓ Chính xác hoàn toàn!'}</div>`;
+  }
   const allOk=gd.checked&&gd.gaps.every((g,gi)=>!g.hide||norm(gd.inp[gi]||'')===norm(g.w));
   h+=`<div class="btn-row">
     ${!gd.checked?`<button class="btn btn-blue" id="chkGap">✓ Kiểm tra</button>`:''}
@@ -656,60 +568,83 @@ function renderGapfill(){
   el.innerHTML=h;
   el.querySelectorAll('.glv[data-lv]').forEach(b=>b.addEventListener('click',()=>{S.gapLevel=parseInt(b.dataset.lv);delete S.gapState[si];renderGapfill();}));
   gd.gaps.forEach((g,gi)=>{if(!g.hide)return;const i=document.getElementById(`gp${gi}`);if(i)i.addEventListener('input',()=>{gd.inp[gi]=i.value;});});
-  document.getElementById('chkGap')?.addEventListener('click',()=>{gd.gaps.forEach((g,gi)=>{if(g.hide){const i=document.getElementById(`gp${gi}`);if(i)gd.inp[gi]=i.value;}});gd.checked=true;S.slotResults[S.curSlot]=gd.gaps.every((g,gi)=>!g.hide||norm(gd.inp[gi]||'')===norm(g.w));renderGapfill();});
+  document.getElementById('chkGap')?.addEventListener('click',()=>{
+    gd.gaps.forEach((g,gi)=>{if(g.hide){const i=document.getElementById(`gp${gi}`);if(i)gd.inp[gi]=i.value;}});
+    gd.checked=true;
+    S.slotResults[S.curSlot]=gd.gaps.every((g,gi)=>!g.hide||norm(gd.inp[gi]||'')===norm(g.w));
+    renderGapfill();
+  });
   document.getElementById('retryGap')?.addEventListener('click',()=>{gd.inp={};gd.checked=false;renderGapfill();});
   document.getElementById('nxtGap')?.addEventListener('click',()=>nextSlot());
 }
 
-/* BLIND */
 function renderBlind(){
   const slot=S.curEssay.slots[S.curSlot];
   const storyNode=S.curEssay.story.split(' → ')[S.curSlot]||'';
   const el=document.getElementById('cb');
-  let h=`<div class="hint">💡 Gợi ý story: <strong>${storyNode}</strong><br>Gõ full câu tiếng Anh từ trí nhớ — không nhìn bài!</div>
+  let h=`<div class="hint">💡 Gợi ý story: <strong>${storyNode}</strong><br>Gõ full câu tiếng Anh từ trí nhớ!</div>
   <textarea class="blind-ta" id="bta" placeholder="Gõ toàn bộ câu..." spellcheck="false" rows="4">${S.blindTxt}</textarea>`;
   if(S.blindChecked){
-    const sc=scoreWord(S.blindTxt,slot.text);const ok=sc>=85;S.slotResults[S.curSlot]=ok;
+    const sc=scoreWord(S.blindTxt,slot.text);
+    const ok=sc>=85;
+    S.slotResults[S.curSlot]=ok;
     const clr=ok?'var(--green)':sc>=60?'var(--yellow)':'var(--red)';
-    h+=`<div class="score-line"><span class="score-num" style="color:${clr}">${sc}%</span><span class="score-msg">${ok?'✓ Word-for-word!':sc>=60?'Gần đúng — xem chỗ sai':'Cần luyện thêm'}</span></div>
+    h+=`<div class="score-line"><span class="score-num" style="color:${clr}">${sc}%</span><span class="score-msg">${ok?'✓ Word-for-word!':sc>=60?'Gần đúng':'Cần luyện thêm'}</span></div>
     <div class="diff-box">${wordDiff(S.blindTxt,slot.text)}</div>
-    <div style="font-size:11px;color:var(--text3);margin-top:5px">🟢 đúng · <span style="color:var(--red)">gạch chân</span> = sai · <span style="color:var(--yellow)">[ ]</span> = thiếu</div>`;
+    <div style="font-size:11px;color:var(--text3);margin-top:5px">🟢 đúng · <span style="color:var(--red)">gạch chân</span>=sai · <span style="color:var(--yellow)">[  ]</span>=thiếu</div>`;
   }
   h+=`<div class="btn-row">
     ${!S.blindChecked?`<button class="btn btn-blue" id="chkBlind">✓ Kiểm tra</button>`:''}
     ${S.blindChecked?`<button class="btn" id="retryBlind">↺ Thử lại</button>`:''}
-    ${S.blindChecked?`<button class="btn btn-green" id="nxtBlind">${S.curSlot<S.curEssay.slots.length-1?'→ Câu tiếp':'🏁 Xem kết quả'}</button>`:''}
+    ${S.blindChecked?`<button class="btn btn-green" id="nxtBlind">${S.curSlot<S.curEssay.slots.length-1?'→ Câu tiếp':'🏁 Kết quả'}</button>`:''}
   </div>`;
   el.innerHTML=h;
-  const ta=document.getElementById('bta');if(ta){ta.addEventListener('input',()=>{S.blindTxt=ta.value;});if(!S.blindChecked)ta.focus();}
+  const ta=document.getElementById('bta');
+  if(ta){ta.addEventListener('input',()=>{S.blindTxt=ta.value;});if(!S.blindChecked)ta.focus();}
   document.getElementById('chkBlind')?.addEventListener('click',()=>{const t=document.getElementById('bta');if(t)S.blindTxt=t.value;S.blindChecked=true;renderBlind();});
   document.getElementById('retryBlind')?.addEventListener('click',()=>{S.blindTxt='';S.blindChecked=false;renderBlind();});
   document.getElementById('nxtBlind')?.addEventListener('click',()=>nextSlot());
 }
 
-function nextSlot(){S.blindTxt='';S.blindChecked=false;if(S.curStage===0||S.curSlot>=S.curEssay.slots.length-1)finishSession();else{S.curSlot++;renderTrain();}}
-
-function finishSession(){
-  const p=getP(S.curEssay.id);const ok=S.slotResults.filter(r=>r===true).length;const total=S.slotResults.length;
-  if(S.curStage===0||ok===total)p[S.curStage]=true;save();renderResult(ok,total);show('s-result');
+function nextSlot(){
+  S.blindTxt='';S.blindChecked=false;
+  if(S.curStage===0||S.curSlot>=S.curEssay.slots.length-1)finishSession();
+  else{S.curSlot++;renderTrain();}
 }
 
-/* RESULT */
+function finishSession(){
+  const p=getP(S.curEssay.id);
+  const ok=S.slotResults.filter(r=>r===true).length;
+  const total=S.slotResults.length;
+  if(S.curStage===0||ok===total)p[S.curStage]=true;
+  save();renderResult(ok,total);show('s-result');
+}
+
 function renderResult(ok,total){
-  const e=S.curEssay,st=S.curStage;const pct=Math.round(ok/total*100);
+  const e=S.curEssay,st=S.curStage;
+  const pct=Math.round(ok/total*100);
   const clr=pct>=85?'var(--green)':pct>=60?'var(--yellow)':'var(--red)';
-  const msg=pct>=85||st===0?'Xuất sắc! 🎉':pct>=60?'Khá tốt 💪':'Cần luyện thêm 📖';
-  const nxt={0:1,1:2,2:3,3:null};const el=document.getElementById('s-result');
+  const nxt={0:1,1:2,2:3,3:null};
+  const el=document.getElementById('s-result');
   let h=`<div class="card"><div class="result-wrap">
     <div class="result-score" style="color:${clr}">${st===0?'✓':ok+'/'+total}</div>
     <div style="font-size:14px;font-weight:600;color:${clr};margin-bottom:4px">${st===0?'Story Chain xong!':pct+'%'}</div>
-    <div class="result-sub">${e.id} · ${STAGES[st].icon} ${STAGES[st].name} · ${msg}</div>
+    <div class="result-sub">${e.id} · ${STAGES[st].icon} ${STAGES[st].name}</div>
     <div class="btn-row" style="justify-content:center">
       <button class="btn" id="rHome">← Danh sách</button>
       <button class="btn" id="rRetry">↺ Làm lại</button>
       ${nxt[st]!==null?`<button class="btn btn-green" id="rNext">→ ${STAGES[nxt[st]].icon} ${STAGES[nxt[st]].name}</button>`:''}
     </div>`;
-  if(st>0){h+=`<div class="result-list">`;e.slots.forEach((sl,i)=>{const ok2=S.slotResults[i];h+=`<div class="rl-row"><div class="rl-icon" style="color:${ok2?'var(--green)':'var(--red)'}">${ok2?'✓':'✗'}</div><div><div class="rl-slot" style="color:${ok2?'var(--green)':'var(--red)'}">${sl.label}</div><div class="rl-txt">${sl.text}</div></div></div>`;});h+=`</div>`;}
+  if(st>0){
+    h+=`<div class="result-list">`;
+    e.slots.forEach((sl,i)=>{
+      const ok2=S.slotResults[i];
+      h+=`<div class="rl-row"><div class="rl-icon" style="color:${ok2?'var(--green)':'var(--red)'}">${ok2?'✓':'✗'}</div>
+      <div><div class="rl-slot" style="color:${ok2?'var(--green)':'var(--red)'}">${sl.label}</div>
+      <div class="rl-txt">${sl.text}</div></div></div>`;
+    });
+    h+=`</div>`;
+  }
   h+=`</div></div>`;
   el.innerHTML=h;
   document.getElementById('rHome').addEventListener('click',()=>{show('s-home');renderHome();});
